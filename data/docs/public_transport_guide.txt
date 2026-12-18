@@ -1,0 +1,9 @@
+ROUTEWISE PUBLIC TRANSPORT GUIDE
+
+ROUTEWISE uses fictional sample services to demonstrate how a traveler can compare time, fare, and transfers. Central Station is the main interchange. The Blue Line Metro and Express Bus B-101 offer sample journeys from Central Station to Tech Park. City Bus B-204 connects at Knowledge Hub with Campus Shuttle CS-1. The transfer point is a short walk between marked platforms and the shuttle bay; follow station signs and allow time to board.
+
+Campus Shuttle CS-1 serves Knowledge Hub, University Campus, and Tech Park Main Gate in the sample network. The student fare example is INR 10 per ride with a valid student ID, and the shuttle is shown at 15-minute intervals. These details are educational examples rather than a live schedule. The sample database records the University Campus to Tech Park direct shuttle journey as 18 minutes, INR 10, and zero transfers.
+
+Use the marked crossing when moving between bus and rail areas. Keep tickets or a valid transit card ready before entering a platform, and check that the destination shown on a vehicle matches your trip. Leave priority seating available for passengers who need it. Step aside from doors when passengers are exiting, and ask station staff for assistance with accessible boarding or a step-free transfer.
+
+Service notices, route names, and journey totals in these guides are fictional workshop data. They do not describe an operating city's actual service. Check the relevant sample route document for stops and recorded totals; if a connection or operating time is not listed there, ROUTEWISE should not guess it.

@@ -1,0 +1,40 @@
+{
+  "corridors": {
+    "blue_line": {
+      "name": "Blue Line Metro",
+      "level": "LOW",
+      "safe": true,
+      "safety_note": "Blue Line Metro and Campus Shuttle CS-1 corridor is clear and safest."
+    },
+    "express_corridor": {
+      "name": "Ring Road Flyover",
+      "level": "HIGH",
+      "safe": false,
+      "safety_note": "Avoid Ring Road Flyover due to ongoing lane repair."
+    },
+    "city_bus_corridor": {
+      "name": "City Bus B-204 corridor",
+      "level": "MODERATE",
+      "safe": true,
+      "safety_note": "City Bus B-204 corridor has moderate traffic; allow extra travel time."
+    },
+    "green_line": {
+      "name": "Green Line Metro",
+      "level": "LOW",
+      "safe": true,
+      "safety_note": "Green Line Metro is running on time."
+    },
+    "museum_corridor": {
+      "name": "Museum Road corridor",
+      "level": "BLOCKED",
+      "safe": false,
+      "safety_note": "Museum Road corridor is blocked by sample roadwork; do not use it."
+    },
+    "campus_shuttle": {
+      "name": "Campus Shuttle CS-1",
+      "level": "LOW",
+      "safe": true,
+      "safety_note": "Campus Shuttle CS-1 is running on time."
+    }
+  }
+}

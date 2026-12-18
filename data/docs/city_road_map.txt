@@ -1,0 +1,9 @@
+ROUTEWISE SAMPLE CITY ROAD MAP
+
+This fictional map describes the sample transit network used by ROUTEWISE. Central Station is the main rail and bus interchange. The Blue Line Metro travels east from Central Station to Knowledge Hub, where passengers can connect to Campus Shuttle CS-1 for Tech Park Main Gate. The combined Metro Blue Line and Shuttle CS-1 journey is recorded as 30 minutes, INR 35, and one transfer.
+
+Express Bus B-101 runs directly from Central Station to Tech Park Main Gate. The sample route takes 42 minutes, costs INR 25, and has no transfers. City Bus B-204 also leaves Central Station for Knowledge Hub, where it connects with CS-1. This lower-fare sample journey takes 55 minutes, costs INR 15, and has one transfer.
+
+North of the central area, University Campus connects to City Museum Station on the Green Line Metro. The sample journey takes 24 minutes and costs INR 28. Campus Shuttle CS-1 also has a direct sample trip between University Campus and Tech Park, recorded as 18 minutes and INR 10. From City Museum, City Bus B-310 runs directly to the Botanical Garden entrance in 35 minutes for INR 20.
+
+Ring Road Flyover is a separate road corridor. The sample traffic feed reports high congestion and a lane repair there, with an estimated 15-minute delay. The simulated advisory favors the Blue Line and shuttle corridor for Central Station to Tech Park. These are local demonstration routes and conditions, not live navigation or current street information. Heritage Fort and Lakefront Promenade are public landmarks on the sample city map; no route comparison for them is seeded in the current database.

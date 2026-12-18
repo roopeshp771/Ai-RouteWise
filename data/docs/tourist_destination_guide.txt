@@ -1,0 +1,13 @@
+ROUTEWISE SAMPLE TOURIST DESTINATION GUIDE
+
+This fictional visitor guide covers four public landmarks in the ROUTEWISE sample city. Transit details are only stated where they appear in the route data; other arrival times and fares are not specified.
+
+City Museum: The sample Green Line Metro journey from University Campus ends at City Museum Station. The recorded trip takes 24 minutes, costs INR 28, and has no transfers. Leave the station using the signed museum exit and check opening information at the venue before planning a visit.
+
+Botanical Garden: City Bus B-310 runs directly from City Museum to the Botanical Garden entrance in the sample network. Its recorded journey is 35 minutes, costs INR 20, and has no transfers. Follow the marked pedestrian path from the stop and use the garden's public entrance.
+
+Heritage Fort: The map marks Old Town Gate as a nearby visitor access point. No route, timetable, or fare for the fort is currently included in the seeded database, so this guide does not claim a particular bus or metro connection. Confirm local access information before travelling.
+
+Lakefront Promenade: The sample map marks Lakefront Park Stop as a public access point. No specific seeded journey or travel time is listed for this landmark. Visitors should stay on signed paths, keep away from restricted water edges, and follow any weather or access notices.
+
+These are sample city-guide descriptions, not real destination listings. Use the recorded route values for planning the journeys that are present in the database, and do not infer missing fares or schedules for the other landmarks.

@@ -1,0 +1,15 @@
+ROUTEWISE SAMPLE BUS AND METRO ROUTES
+
+The following route names and journey totals belong to the fictional ROUTEWISE database. Times and fares are whole-journey sample values, not live estimates.
+
+Central Station to Tech Park:
+- Metro Blue Line + Shuttle CS-1: board the Blue Line at Central Station, change at Knowledge Hub to CS-1, and alight at Tech Park Main Gate. The recorded journey is 30 minutes, INR 35, and one transfer.
+- Express Bus B-101 Direct: board at Central Station and remain on the bus to Tech Park Main Gate. The recorded journey is 42 minutes, INR 25, and zero transfers.
+- City Bus B-204 + Shuttle CS-1: take B-204 from Central Station to Knowledge Hub and transfer to CS-1 for Tech Park Main Gate. The recorded journey is 55 minutes, INR 15, and one transfer.
+
+Other seeded sample journeys:
+- Green Line Metro to City Museum: University Campus to City Museum Station, 24 minutes, INR 28, and zero transfers.
+- City Bus B-310 Direct: City Museum to the Botanical Garden entrance, 35 minutes, INR 20, and zero transfers.
+- Campus Shuttle CS-1 Direct: University Campus to Tech Park Main Gate, 18 minutes, INR 10, and zero transfers.
+
+The student-fare example for CS-1 is INR 10 per ride with a valid student ID. The sample service interval is every 15 minutes. Do not add a segment fare to another fare or calculate a new journey total; quote the recorded whole-route amount. The Blue Line, Green Line, B-101, B-204, B-310, and CS-1 names are fictional examples for this workshop.

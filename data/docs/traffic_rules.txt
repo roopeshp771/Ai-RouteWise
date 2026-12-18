@@ -1,0 +1,11 @@
+ROUTEWISE SAMPLE TRAFFIC AND SAFETY RULES
+
+This page describes fictional workshop-city guidance for safe travel. It is not a statement of real municipal law. Follow posted signs and instructions from local authorities in any real location.
+
+Two-wheeler riders and passengers should wear a correctly fastened helmet. Car occupants should use seatbelts. Obey traffic signals, yield at marked pedestrian crossings, and never speed, drive against traffic, or use an unsafe shortcut. A sample speed limit is 40 km/h on ordinary city streets and 25 km/h near schools and busy pedestrian crossings; a lower posted limit takes priority.
+
+Dedicated bus lanes are reserved for authorized public transport. Private cars and two-wheelers must not use them to bypass queues. Keep clear of bus stops and allow buses to enter or leave their marked lane. Use the designated crossing rather than stepping through moving traffic.
+
+For workshop demonstrations only, the sample fine is INR 500 for riding without a helmet, INR 1,000 for exceeding a posted speed limit, INR 500 for unauthorized use of a dedicated bus lane, and INR 300 for crossing against a signal or away from a marked crossing. These amounts are invented examples, not enforceable real-world fines.
+
+During heavy rain, avoid flooded underpasses and do not enter water-covered roads when their depth is uncertain. The simulated traffic feed currently marks Ring Road Flyover as highly congested, with a lane repair and an estimated 15-minute delay. For the sample Central Station to Tech Park trip, its advisory recommends the Blue Line Metro and Campus Shuttle CS-1 corridor instead. Traffic conditions in this guide are simulated and may not reflect current conditions.

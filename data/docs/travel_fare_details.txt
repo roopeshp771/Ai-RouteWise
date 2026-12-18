@@ -1,0 +1,15 @@
+ROUTEWISE SAMPLE TRAVEL FARES
+
+All amounts below are fictional sample values in Indian rupees (INR) from the ROUTEWISE route database. Each amount is the total recorded for the complete journey named here. The database does not provide a separate fare breakdown for each leg of a transfer, so do not calculate one.
+
+Central Station to Tech Park:
+- Metro Blue Line + Shuttle CS-1: INR 35 for the 30-minute journey with one transfer.
+- Express Bus B-101 Direct: INR 25 for the 42-minute journey with zero transfers.
+- City Bus B-204 + Shuttle CS-1: INR 15 for the 55-minute journey with one transfer.
+
+Other seeded journeys:
+- Green Line Metro to City Museum, from University Campus: INR 28 for 24 minutes with zero transfers.
+- City Bus B-310 Direct, from City Museum to Botanical Garden: INR 20 for 35 minutes with zero transfers.
+- Campus Shuttle CS-1 Direct, from University Campus to Tech Park: INR 10 for 18 minutes with zero transfers.
+
+The CS-1 student-fare example is INR 10 per ride when the passenger presents a valid student ID. The sample guide shows the shuttle operating every 15 minutes; this is a demonstration interval, not a live timetable. The whole-journey CS-1 direct value in the database is INR 10. No standard shuttle fare, refund rule, pass price, or other discount amount is specified here. Ask only about prices shown in these sample records, and treat them as workshop data rather than current public fares.
